@@ -1,19 +1,44 @@
-# 📄 Document question answering template
+# Hello World React App
 
-A simple Streamlit app that answers questions about an uploaded document via OpenAI's GPT-3.5.
+A simple React application that displays "Hello World!"
 
-[![Open in Streamlit](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://document-question-answering-template.streamlit.app/)
+## Installation
 
-### How to run it on your own machine
+Install the dependencies:
 
-1. Install the requirements
+```bash
+npm install
+```
 
-   ```
-   $ pip install -r requirements.txt
-   ```
+## Running the App
 
-2. Run the app
+Start the development server:
 
-   ```
-   $ streamlit run streamlit_app.py
-   ```
+```bash
+npm start
+```
+
+The app will open automatically in your browser at `http://localhost:3000`
+
+## Building for Production
+
+Create a production build:
+
+```bash
+npm run build
+```
+
+The build files will be generated in the `dist/` directory.
+
+## Project Structure
+
+```
+.
+├── public/
+│   └── index.html          # HTML template
+├── src/
+│   ├── App.js              # Main App component
+│   └── index.js            # Entry point
+├── package.json            # Dependencies and scripts
+└── webpack.config.js       # Webpack configuration
+```
